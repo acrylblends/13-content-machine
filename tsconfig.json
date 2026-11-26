@@ -15,5 +15,6 @@
     "jsx": "react-jsx",
     "jsxImportSource": "#acryl-jsx"
   },
-  "include": ["src", "test", "plugins"]
+  "include": ["src", "test", "plugins"],
+  "exclude": ["plugins/content-studio/client"]
 }
