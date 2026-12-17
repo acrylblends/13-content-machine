@@ -61,7 +61,7 @@ sentence said twice, long pauses) and its transcript in `.acrylblends/sample/`.
 
 ## Install
 
-Make your own copy to change: `npx acryl new my-content-machine github:acrylblends/13-content-machine`.
+Make your own copy to change: `npx acryl new my-content-machine github:acrylblends/13-content-machine`. With Homebrew on macOS or Linux, `brew install acryl` installs the command (`brew upgrade acryl` updates it; [formula](https://formulae.brew.sh/formula/acryl)), then `acryl new my-content-machine github:acrylblends/13-content-machine` does the same.
 
 Installers (from the latest release, <https://github.com/acrylblends/13-content-machine/releases/latest>):
 
